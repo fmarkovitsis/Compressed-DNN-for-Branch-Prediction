@@ -1,0 +1,22 @@
+********************************************************************
+MARKOVITSIS FILIPPOS	03488	fmarkovitsis@uth.gr
+15/9/2025
+********************************************************************
+
+CODE folder:
+	-hybrid_arch.ipynb:		the original file containing the unoptimized architecture,
+							training and inference
+	-hls4ml_notebook.ipynb:	the notebook in which the whole optimization/synthesis
+							process happened
+	-best_q_model_nu.h5:	the file containing the weights of the final, optimized
+							model
+	-model_lstm_2:			a folder containing the final project, as it was produced 
+							by vitis hls
+							
+REPORTS	:
+	-csynth.rpt:			synthesis report produced during the last synthesis attempt 
+							contains information about area and latency
+							as no real reference to the power was included in this project,
+							the corresponding report, if separate, is not included
+							the path to all reports is:
+								/CODE/model_lstm_2/myproject_prj/solution1/syn/report
